@@ -1,11 +1,13 @@
-NAME = megaphone
+NAME = phonebook
 
 CC = c++
 CFLAGS = -Wall -Wextra -Werror -g
 
 BUILD_DIR = build
 
-SRCS = megaphone.cpp
+SRCS = main.cpp \
+	PhoneBook.cpp \
+	Contact.cpp \
 
 OBJS = $(SRCS:%.cpp=$(BUILD_DIR)/%.o)
 DEPS = $(OBJS:.o=.d)

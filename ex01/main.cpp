@@ -12,7 +12,28 @@
 
 #include "PhoneBook.hpp"
 
-int	main(int ac, char **av)
+int	main(void)
 {
-	
+	std::string cmd;
+	PhoneBook	my_phone_book;
+
+	std::cout << "Welcome to your phone book !" << std::endl;
+	while (1)
+	{
+		std::cout << "What do you want to do ? (ADD, SEARCH or EXIT)" << std::endl;
+		std::cin >> cmd;
+		if (cmd == "EXIT")
+			break;
+		else if (cmd == "ADD")
+		{
+			my_phone_book.add();
+		}
+		else if (cmd == "SEARCH")
+		{
+			my_phone_book.search();
+		}
+		else
+			continue;
+	}
+	return (0);
 }

@@ -16,6 +16,13 @@
 class Contact{
 	
 	public :
+		int	index;
+		std::string	firstname;
+		std::string	lastname;
+		std::string	nickname;
+		std::string	phone_number;
+		std::string	darkest_secret;
+
 		Contact(void);
 		~Contact(void);
 };

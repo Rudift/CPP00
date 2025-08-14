@@ -16,8 +16,15 @@
 class PhoneBook{
 	
 	public :
+		Contact	contacts[8];
+
 		PhoneBook(void);
 		~PhoneBook(void);
+
+		void	add(void);
+		void	search(void);
+	private :
+		void	display(std::string text);
 };
 
 #endif
