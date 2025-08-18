@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "PhoneBook.hpp"
+#include "main.hpp"
 
 Contact::Contact(void){
 	//std::cout << "Contact constructor called" << std::endl;

@@ -1,30 +1,22 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   PhoneBook.class.hpp                                :+:      :+:    :+:   */
+/*   main.hpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: vdeliere <vdeliere@student.42.fr>          #+#  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2025-08-14 09:55:29 by vdeliere          #+#    #+#             */
-/*   Updated: 2025-08-14 09:55:29 by vdeliere         ###   ########.fr       */
+/*   Created: 2025-08-18 09:10:47 by vdeliere          #+#    #+#             */
+/*   Updated: 2025-08-18 09:10:47 by vdeliere         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef PHONEBOOK_CLASS_H
-# define PHONEBOOK_CLASS_H
+#ifndef MAIN_HPP
+# define MAIN_HPP
 
-class PhoneBook{
-	
-	public :
-		Contact	contacts[8];
-
-		PhoneBook(void);
-		~PhoneBook(void);
-
-		void	add(void);
-		void	search(void);
-	private :
-		void	display(std::string text);
-};
+#  include <iostream>
+#  include <string>
+#  include <iomanip>
+#  include "Contact.hpp"
+#  include "PhoneBook.hpp"
 
 #endif

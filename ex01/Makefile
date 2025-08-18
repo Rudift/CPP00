@@ -1,7 +1,7 @@
 NAME = phonebook
 
 CC = c++
-CFLAGS = -Wall -Wextra -Werror -g
+CFLAGS = -Wall -Wextra -Werror -std=c++98
 
 BUILD_DIR = build
 

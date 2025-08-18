@@ -5,18 +5,29 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: vdeliere <vdeliere@student.42.fr>          #+#  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2025-08-14 10:05:34 by vdeliere          #+#    #+#             */
-/*   Updated: 2025-08-14 10:05:34 by vdeliere         ###   ########.fr       */
+/*   Created: 2025-08-18 09:11:08 by vdeliere          #+#    #+#             */
+/*   Updated: 2025-08-18 09:11:08 by vdeliere         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef PHONEBOOK_H
-# define PHONEBOOK_H
+#ifndef PHONEBOOK_HPP
+# define PHONEBOOK_HPP
 
-#  include <iostream>
-#  include <string>
-#  include <iomanip>
-#  include "Contact.class.hpp"
-#  include "PhoneBook.class.hpp"
+# include <string>
+# include "Contact.hpp"
 
+class PhoneBook{
+	
+	public :
+		Contact	contacts[8];
+
+		PhoneBook(void);
+		~PhoneBook(void);
+
+		void	add(void);
+		void	search(void);
+	private :
+		void	display(std::string text);
+		bool	is_str_num(std::string s);
+};
 #endif
