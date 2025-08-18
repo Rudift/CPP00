@@ -19,7 +19,7 @@ int	main(void)
 	PhoneBook	my_phone_book;
 
 	std::cout << "Welcome to your phone book !" << std::endl;
-	while (1)
+	while (true)
 	{
 		std::cout << "What do you want to do ? (ADD, SEARCH or EXIT)" << std::endl;
 		std::getline(std::cin, cmd);

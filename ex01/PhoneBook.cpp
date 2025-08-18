@@ -71,9 +71,7 @@ void	PhoneBook::add(void){
 
 	if (i == 8)
 		std::cout << "Maximum number of contact reached" << std::endl;
-
 	else {
-		this->contacts[i].index = '0' + 1;
 		this->contacts[i].firstname = read_entry("First name: ", false);
 		this->contacts[i].lastname = read_entry("Last name: ", false);
 		this->contacts[i].nickname = read_entry("Nickname: ", false);
@@ -109,7 +107,7 @@ void	PhoneBook::search(void){
 
 	while (!this->contacts[i].firstname.empty() && i < 8)
 	{
-		std::cout << std::right << std::setw(10) << this->contacts[i].index;
+		std::cout << std::right << std::setw(10) << i + 1;
 		std::cout << '|';
 		display(this->contacts[i].firstname);
 		std::cout << '|';
@@ -133,15 +131,11 @@ void	PhoneBook::search(void){
 			std::cin.ignore();
 			continue;
 		}
-		if (index_to_display.compare((const_string)this->nb_contacts)){
-
-		}
 
 		if (index_to_display.size() == 1 && is_str_num(index_to_display))
 		{
-			i = 0;
-			while (this->contacts[i].index != index_to_display)
-				i++;
+			i = index_to_display[0] - '0' - 1;
+			std::cout << "i = " << i << std::endl;
 			std::cout << "First name: " << this->contacts[i].firstname << std::endl;
 			std::cout << "Last name : " << this->contacts[i].lastname << std::endl;
 			std::cout << "Nickname : " << this->contacts[i].nickname << std::endl;

@@ -18,7 +18,6 @@
 class Contact{
 	
 	public :
-		std::string index;
 		std::string	firstname;
 		std::string	lastname;
 		std::string	nickname;
