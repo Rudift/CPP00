@@ -22,7 +22,7 @@ int	main(void)
 	while (1)
 	{
 		std::cout << "What do you want to do ? (ADD, SEARCH or EXIT)" << std::endl;
-		std::cin >> cmd;
+		std::getline(std::cin, cmd);
 		if (cmd == "EXIT")
 			break;
 		else if (cmd == "ADD")

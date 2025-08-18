@@ -12,8 +12,8 @@
 
 #include "main.hpp"
 
-Contact::Contact(void){
-	//std::cout << "Contact constructor called" << std::endl;
+Contact::Contact(void) {
+	std::cout << "Contact constructor called" << std::endl;
 	return;
 }
 

@@ -16,6 +16,7 @@
 #  include <iostream>
 #  include <string>
 #  include <iomanip>
+#  include <cctype>
 #  include "Contact.hpp"
 #  include "PhoneBook.hpp"
 

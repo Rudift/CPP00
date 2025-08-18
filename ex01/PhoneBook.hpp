@@ -20,14 +20,18 @@ class PhoneBook{
 	
 	public :
 		Contact	contacts[8];
+		int				nb_contacts;
+		//std::string		oldest_index;
 
 		PhoneBook(void);
 		~PhoneBook(void);
 
 		void	add(void);
 		void	search(void);
+
 	private :
-		void	display(std::string text);
-		bool	is_str_num(std::string s);
+		void		display(std::string text);
+		bool		is_str_num(std::string s);
+		std::string	read_entry(const std::string& prompt, bool is_num);
 };
 #endif
