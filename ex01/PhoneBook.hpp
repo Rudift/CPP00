@@ -21,7 +21,7 @@ class PhoneBook{
 	public :
 		Contact	contacts[8];
 		int				nb_contacts;
-		//std::string		oldest_index;
+		int				oldest_index;
 
 		PhoneBook(void);
 		~PhoneBook(void);

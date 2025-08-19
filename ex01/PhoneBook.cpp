@@ -12,7 +12,7 @@
 
 #include "main.hpp"
 
-PhoneBook::PhoneBook(void) : nb_contacts(0){
+PhoneBook::PhoneBook(void) : nb_contacts(0), oldest_index(0){
 	//std::cout << "PhoneBook constructor called" << std::endl;
 	return;
 }
@@ -68,18 +68,20 @@ void	PhoneBook::add(void){
 	while(!this->contacts[i].firstname.empty()
 		&& i < 8)
 		i++;
-
-	if (i == 8)
-		std::cout << "\nMaximum number of contact reached" << std::endl;
-	else {
-		this->contacts[i].firstname = read_entry("\nFirst name: ", false);
-		this->contacts[i].lastname = read_entry("\nLast name: ", false);
-		this->contacts[i].nickname = read_entry("\nNickname: ", false);
-		this->contacts[i].phone_number = read_entry("\nPhone number: ", true);
-		this->contacts[i].darkest_secret = read_entry("\nDarkest secret: ", false);
-		if (this->nb_contacts < 8)
-			this->nb_contacts++;
+	
+	if (i == 8){
+		i = this->oldest_index;
+		oldest_index++;
+		if (oldest_index > 8)
+			oldest_index = 0;
 	}
+	this->contacts[i].firstname = read_entry("\nFirst name: ", false);
+	this->contacts[i].lastname = read_entry("\nLast name: ", false);
+	this->contacts[i].nickname = read_entry("\nNickname: ", false);
+	this->contacts[i].phone_number = read_entry("\nPhone number: ", true);
+	this->contacts[i].darkest_secret = read_entry("\nDarkest secret: ", false);
+	if (this->nb_contacts < 8)
+		this->nb_contacts++;
 	return;
 }
 
