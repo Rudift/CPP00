@@ -72,7 +72,7 @@ void	PhoneBook::add(void){
 	if (i == 8){
 		i = this->oldest_index;
 		oldest_index++;
-		if (oldest_index > 8)
+		if (oldest_index >= 8)
 			oldest_index = 0;
 	}
 	this->contacts[i].firstname = read_entry("\nFirst name: ", false);
@@ -134,9 +134,9 @@ void	PhoneBook::search(void){
 
 		if (index_to_display.size() == 1 && is_str_num(index_to_display)){
 			i = index_to_display[0] - '0' - 1;
-			if (i + 1 > this->nb_contacts){
+			if (i < 0 || i + 1 > this->nb_contacts){
 				std::cout << "\nInvalid index number" << std::endl;
-				break;
+				continue;
 			}
 
 			std::cout << "First name: " << this->contacts[i].firstname << std::endl;

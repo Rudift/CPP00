@@ -23,6 +23,11 @@ int	main(void)
 	{
 		std::cout << "What do you want to do ? (ADD, SEARCH or EXIT) : ";
 		std::getline(std::cin, cmd);
+		if (std::cin.eof() || std::cin.fail())
+		{
+			std::cout << "\nExiting..." << std::endl;
+			break;
+		}
 		if (cmd == "EXIT")
 			break;
 		else if (cmd == "ADD")
