@@ -13,7 +13,7 @@
 #include "main.hpp"
 
 Contact::Contact(void) {
-	std::cout << "Contact constructor called" << std::endl;
+	//std::cout << "Contact constructor called" << std::endl;
 	return;
 }
 

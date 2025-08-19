@@ -18,16 +18,17 @@ int	main(void)
 	std::string cmd;
 	PhoneBook	my_phone_book;
 
-	std::cout << "Welcome to your phone book !" << std::endl;
+	std::cout << "\nWelcome to your phone book !\n" << std::endl;
 	while (true)
 	{
-		std::cout << "What do you want to do ? (ADD, SEARCH or EXIT)" << std::endl;
+		std::cout << "\nWhat do you want to do ? (ADD, SEARCH or EXIT) : ";
 		std::getline(std::cin, cmd);
 		if (cmd == "EXIT")
 			break;
 		else if (cmd == "ADD")
 		{
 			my_phone_book.add();
+			std::cout << "\n nb_contact =" << my_phone_book.nb_contacts << std::endl;
 		}
 		else if (cmd == "SEARCH")
 		{
