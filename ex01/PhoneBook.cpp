@@ -18,7 +18,7 @@ PhoneBook::PhoneBook(void) : nb_contacts(0), oldest_index(0){
 }
 
 PhoneBook::~PhoneBook(void){
-	std::cout << "PhoneBook destructor called" << std::endl;
+	//std::cout << "PhoneBook destructor called" << std::endl;
 	return;
 }
 

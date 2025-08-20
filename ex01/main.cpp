@@ -33,7 +33,10 @@ int	main(void)
 		else if (cmd == "ADD")
 			my_phone_book.add();
 		else if (cmd == "SEARCH")
-			my_phone_book.search();
+			if (my_phone_book.nb_contacts != 0)
+				my_phone_book.search();
+			else
+				std::cout << "Phone book empty !\nPlease add a contact first" << std::endl;
 		else
 			continue;
 	}
